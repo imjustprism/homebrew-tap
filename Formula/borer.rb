@@ -1,24 +1,24 @@
 class Borer < Formula
   desc "Blazing fast, Rust-based reverse engineering tool built for humans and AI"
   homepage "https://github.com/imjustprism/borer"
-  version "0.3.3"
+  version "0.3.4"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/imjustprism/borer/releases/download/v0.3.3/borer-v0.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "be915dd6983ffb3e059b6bf6f5d22451ecca97fa49621859a04745860a2f2715"
+      url "https://github.com/imjustprism/borer/releases/download/v0.3.4/borer-v0.3.4-aarch64-apple-darwin.tar.gz"
+      sha256 "fb474bf55d16cc5aa765f11f035d8042b94ba97b0abd30f35a0bf105c59333d4"
     end
     on_intel do
-      url "https://github.com/imjustprism/borer/releases/download/v0.3.3/borer-v0.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "c0e0cc6e51ccf4032112918f29f4e185e6034c138686464de2e0689ebe6d3133"
+      url "https://github.com/imjustprism/borer/releases/download/v0.3.4/borer-v0.3.4-x86_64-apple-darwin.tar.gz"
+      sha256 "3d60aa90d60262ce479b92c9c29053069945a63bb945028e65c282b2744f49d2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/imjustprism/borer/releases/download/v0.3.3/borer-v0.3.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "711fb04d7ea4f49c35bfa6b710d6ccf2f75d0fd8c6d331f625c4956e9c2e82f4"
+      url "https://github.com/imjustprism/borer/releases/download/v0.3.4/borer-v0.3.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "633d0fd2685eeedc978537196e07a97ade4fc21a309c5658d5322ae05bb307c8"
     end
   end
 
